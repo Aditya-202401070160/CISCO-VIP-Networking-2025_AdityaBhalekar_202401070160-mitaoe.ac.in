@@ -1,0 +1,8 @@
+hostname R1
+interface Gig0/0
+ ip address 10.0.12.1 255.255.255.252
+interface Gig0/1
+ ip address 10.0.31.2 255.255.255.252
+interface Gig0/2
+ ip address 192.168.10.1 255.255.255.0
+router ospf 1
